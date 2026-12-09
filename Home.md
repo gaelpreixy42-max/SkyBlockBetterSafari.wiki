@@ -22,4 +22,4 @@ Built on [Critter Mod](https://github.com/MrCloudy2/critterMod) by MrCloudy2, re
 
 *Not affiliated with or endorsed by Hypixel, Mojang or Microsoft. Use it at your own risk and check Hypixel's rules on modifications.*
 
-Downloads: [GitHub releases](https://github.com/gaelpreixy42-max/.SkyBlock-Better-Safari/releases) (also on CurseForge and Modrinth).
+Downloads: [Modrinth](https://modrinth.com/mod/skyblock-better-safari) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/skyblock-better-safari-sbbs) · [GitHub releases](https://github.com/gaelpreixy42-max/.SkyBlock-Better-Safari/releases)
