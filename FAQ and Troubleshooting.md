@@ -7,7 +7,7 @@ A required mod is missing or made for another Minecraft version. Install Fabric 
 The mod relies on libraries (MoulConfig, for example) that may not support a brand new Minecraft version yet. Use a supported version (see [[Installation]]) and wait for an update.
 
 **Is it allowed on Hypixel?**
-SBBS only shows information and routes and never acts for you. Rules can change, so read Hypixel's rules on modifications yourself and use the mod at your own risk.
+SBBS shows information and routes. Its only automatic actions are party commands (`/p`) after an explicit click in the party finder. Rules can change, so read Hypixel's rules on modifications yourself and use the mod at your own risk.
 
 **The chat or the party finder says it is not connected.**
 Join the chat first (Chat tab of the options). The status line says why if the server cannot be reached.
