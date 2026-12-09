@@ -7,6 +7,7 @@
 | J | Skip the current spot |
 | N | Show or hide marks |
 | Y | SBBS chat |
+| M | Safari map |
 
 The party finder has no key by default; you can bind one in the game's controls.
 

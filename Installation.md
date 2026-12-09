@@ -15,7 +15,7 @@
 
 ## Good to know
 
-- **Do not install it with Critter Mod.** Your Critter Mod run history is imported on first launch.
+- **Critter Mod** is not needed: SBBS includes its features. If both are installed, SBBS switches Critter Mod off and says so in chat; remove Critter Mod when you can. Its run history is imported on first launch.
 - With **SkyHanni**, turn off one of the two Hideyho finders.
 - If the game shows "Incompatible mods found", a required mod is missing or made for another Minecraft version. See [[FAQ and Troubleshooting]].
 - A message in chat tells you when a new version is out (option "New version").
