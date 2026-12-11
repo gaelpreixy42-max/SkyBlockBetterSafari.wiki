@@ -9,7 +9,7 @@
 
 - Other people running the mod get a small `[SBBS]` after their name. In a party, the mod says once that it is running (can be turned off).
 
-## Party finder (off by default)
+## Party finder (on by default)
 
 Open it with `/sbbs pf`, the **Party** button of the run screen or the pause menu. `/sbbs pf toggle` turns the option on or off.
 
